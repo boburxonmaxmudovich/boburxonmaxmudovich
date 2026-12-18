@@ -3,7 +3,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:09090b,50:172554,100:2563eb&height=220&section=header&text=BOBURXON&MAXAMATOV&MAXMUDOVICH&fontSize=55&fontColor=ffffff&fontAlignY=38&desc=FULL-STACK%20DEVELOPER&descSize=18&descAlignY=58&animation=fadeIn" width="100%" />
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=1000&color=60A5FA&center=true&vCenter=true&width=600&lines=Flutter+%26+Dart+Developer;React+%26+TypeScript+Developer;PHP+Backend+Developer;Building+Digital+Products" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=1000&color=60A5FA&center=true&vCenter=true&width=600&lines=Frontend+%26+Dart+Developer;React+%26+TypeScript+Developer;PHP+Backend+Developer;Building+Digital+Products" />
 
 <br/>
 
